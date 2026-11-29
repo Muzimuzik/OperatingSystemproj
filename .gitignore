@@ -2,4 +2,5 @@
 /worker
 /client
 /tests/test_jobs
+out/
 *.o

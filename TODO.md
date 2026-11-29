@@ -3,8 +3,8 @@
     * **Client (`./client`)** — A lightweight console dashboard that allows users to submit tasks, monitor active execution states, fetch logs, and cancel jobs.
     * **Server (`./server`)** — The central dispatch and orchestration center responsible for managing concurrent client connections, queuing tasks, implementing scheduling policies, and coordinating workers.
     * **Worker (`./worker`)** — An isolated execution node that connects to the server, receives binary commands, runs them safely in subprocesses, intercepts their output streams, and reports execution statuses.
-- [ ] Finish writing `server.c`
-- [ ] Finish writing `worker.c`
+- [x] Finish writing `server.c`
+- [x] Finish writing `worker.c`
 
 ---
 
@@ -43,6 +43,6 @@ Acts as the main orchestrator to handle concurrent input streams, balance incomi
 Maintains continuous code stability, uniform builds, and standard architectural documentation for the workspace.
 
 #### Deliverables & Tasks
-* **Structured Compilation Layout** — Write a comprehensive `Makefile` detailing target recipes for client, server, and worker binaries.
-* **Automated Quality Checks** — Integrate explicit autotests validating boundary conditions, concurrency limits, and timeout crashes.
-* **Technical Summary Record** — Prepare a detailed 4-page project brief exported to PDF, mapping design benchmarks and runtime results.
+* [x] **Structured Compilation Layout** — Write a comprehensive `Makefile` detailing target recipes for client, server, and worker binaries.
+* [x] **Automated Quality Checks** — Integrate explicit autotests validating boundary conditions, concurrency limits, and timeout crashes.
+* [ ] **Technical Summary Record** — Prepare a detailed 4-page project brief exported to PDF, mapping design benchmarks and runtime results.

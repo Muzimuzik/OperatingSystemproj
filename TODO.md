@@ -5,7 +5,7 @@
     * **Worker (`./worker`)** — An isolated execution node that connects to the server, receives binary commands, runs them safely in subprocesses, intercepts their output streams, and reports execution statuses.
 - [ ] Finish writing `server.c`
 - [ ] Finish writing `worker.c`
-
+- [ ] Test `server-client-worker` conection
 ---
 
 ## 🗂️ Detailed Technical Specifications & Implementation Guide
